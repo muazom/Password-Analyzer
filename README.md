@@ -1,2 +1,6 @@
-# Password-Analyzer
-A simple Python tool that checks how strong a password is by analyzing length, characters used, and common weak patterns. Generates a rating and gives feedback to help improve password security.
+Analyzes the strength of a password and gives a rating from Very Weak to Very Strong.
+
+How to use
+
+Update the password in the script or run the script and enter a password when prompted.
+Run python password_analyzer.py.
